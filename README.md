@@ -130,8 +130,7 @@ Dengan adanya file koneksi, program PHP dapat menjalankan perintah SQL untuk men
 
 **Dokumentasi:**
 
-![Hasil Pembuatan Tabel](images/Gambar10.jpg)
-![Hasil Pembuatan Tabel](images/Gambar34.jpg)
+![Koneksi Database](images/Gambar10.jpg)
 
 ### 3.8 Menampilkan Data Barang (READ)
 
@@ -144,7 +143,7 @@ Data ditampilkan dalam bentuk tabel yang berisi gambar, nama barang, kategori, h
 Selain itu, gambar barang ditampilkan menggunakan tag HTML `<img>` dengan mengambil nama file gambar dari database.
 
 **Dokumentasi:**
-![Hasil Pembuatan Tabel](images/Gambar8.jpg)
+![Membuat Folder Data Barang](images/Gambar8.jpg)
 
 ### 3.9 Menambahkan Data Barang (CREATE)
 
@@ -157,9 +156,9 @@ Ketika formulir dikirim, program PHP memproses data menggunakan metode POST dan 
 Fitur upload gambar juga digunakan agar setiap barang dapat memiliki gambar yang ditampilkan pada halaman utama.
 
 **Dokumentasi:**
-![Hasil Pembuatan Tabel](images/Gambar7.jpg)
+![Menambahkan Data Barang](images/Gambar7.jpg)
 
-![Hasil Pembuatan Tabel](images/Gambar9.jpg)
+![Data Barang](images/Gambar9.jpg)
 
 #### 3.10 Mengubah Data Barang (UPDATE)
 
@@ -176,9 +175,9 @@ Pada proses pengujian, sempat ditemukan kesalahan ketika kategori berubah menjad
 Setelah diperbaiki, perubahan harga dan kategori dapat disimpan dengan benar. Gambar lama juga tetap digunakan apabila pengguna tidak mengunggah gambar baru.
 
 **Dokumentasi:**
-![Hasil Pembuatan Tabel](images/Gambar26.jpg)
+![Mengubah Data Hp OPPO](images/Gambar26.jpg)
 
-![Hasil Pembuatan Tabel](images/Gambar27.jpg)
+![Hasil Mengubah Data](images/Gambar27.jpg)
 
 #### 3.11 Menghapus Data Barang (DELETE)
 
@@ -191,11 +190,13 @@ Pada halaman utama, ditambahkan link Hapus pada setiap baris data barang. Ketika
 Setelah penghapusan berhasil, halaman kembali ke `index.php` dan data yang dihapus tidak lagi ditampilkan.
 
 **Dokumentasi:**
-![Hasil Pembuatan Tabel](images/Gambar31.jpg)
+![Menambah Tombol Hapus](images/Gambar28.jpg)
 
-![Hasil Pembuatan Tabel](images/Gambar32.jpg)
+[Menambah Tombol Hapus](images/Gambar29.jpg)
 
-![Hasil Pembuatan Tabel](images/Gambar33.jpg)
+![Menghapus Data](images/Gambar30.jpg)
+
+![Menghapus Data](images/Gambar31.jpg)
 
 ### 4. Struktur Folder Proyek
 
