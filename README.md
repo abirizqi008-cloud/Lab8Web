@@ -199,9 +199,7 @@ Setelah penghapusan berhasil, halaman kembali ke `index.php` dan data yang dihap
 ### 4. Struktur Folder Proyek
 
 Lab8Web/
-│
 ├── gambar/
-│
 ├── koneksi.php
 ├── index.php
 ├── tambah.php
