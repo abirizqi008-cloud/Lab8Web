@@ -40,7 +40,7 @@ Setelah keduanya berjalan, aplikasi dapat diakses melalui browser menggunakan lo
 
 **Dokumentasi:**
 
-![XAMPP Control Panel](images/Gambar1.jpg)
+![XAMPP Control Panel](gambar/Gambar1.jpg)
 
 ### 3.2 Membuka phpMyAdmin
 
@@ -52,7 +52,7 @@ phpMyAdmin digunakan untuk membuat database, membuat tabel, serta mengelola data
 
 **Dokumentasi:**
 
-![Halaman phpMyAdmin](images/Gambar2.jpg)
+![Halaman phpMyAdmin](gambar/Gambar2.jpg)
 
 ### 3.3 Membuat Database
 
@@ -68,8 +68,8 @@ Database ini digunakan untuk menyimpan data barang yang akan dikelola melalui ap
 
 **Dokumentasi:**
 
-![Membuat Database](images/Gambar3.jpg)
-![Membuat Database](images/Gambar4.jpg)
+![Membuat Database](gambar/Gambar3.jpg)
+![Membuat Database](gambar/Gambar4.jpg)
 
 ### 3.4 Membuat Tabel Data Barang
 
@@ -101,7 +101,7 @@ CREATE TABLE data_barang (
 
 **Dokumentasi:**
 
-![Perintah Membuat Tabel](images/Gambar5.jpg)
+![Perintah Membuat Tabel](gambar/Gambar5.jpg)
 
 ### 3.5 Hasil Pembuatan Tabel
 
@@ -111,7 +111,7 @@ Tabel tersebut menjadi tempat penyimpanan seluruh informasi barang yang nantinya
 
 **Dokumentasi:**
 
-![Hasil Pembuatan Tabel](images/Gambar6.jpg)
+![Hasil Pembuatan Tabel](gambar/Gambar6.jpg)
 
 #### 3.7 Membuat Koneksi Database
 
@@ -130,7 +130,7 @@ Dengan adanya file koneksi, program PHP dapat menjalankan perintah SQL untuk men
 
 **Dokumentasi:**
 
-![Koneksi Database](images/Gambar10.jpg)
+![Koneksi Database](gambar/Gambar9.jpg)
 
 ### 3.8 Menampilkan Data Barang (READ)
 
@@ -143,7 +143,7 @@ Data ditampilkan dalam bentuk tabel yang berisi gambar, nama barang, kategori, h
 Selain itu, gambar barang ditampilkan menggunakan tag HTML `<img>` dengan mengambil nama file gambar dari database.
 
 **Dokumentasi:**
-![Membuat Folder Data Barang](images/Gambar8.jpg)
+![Membuat Folder Data Barang](gambar/Gambar17.jpg)
 
 ### 3.9 Menambahkan Data Barang (CREATE)
 
@@ -156,9 +156,9 @@ Ketika formulir dikirim, program PHP memproses data menggunakan metode POST dan 
 Fitur upload gambar juga digunakan agar setiap barang dapat memiliki gambar yang ditampilkan pada halaman utama.
 
 **Dokumentasi:**
-![Menambahkan Data Barang](images/Gambar7.jpg)
+![Menambahkan Data Barang](gambar/Gambar10.jpg)
 
-![Data Barang](images/Gambar9.jpg)
+![Data Barang](gambar/Gambar11.jpg)
 
 #### 3.10 Mengubah Data Barang (UPDATE)
 
@@ -175,9 +175,9 @@ Pada proses pengujian, sempat ditemukan kesalahan ketika kategori berubah menjad
 Setelah diperbaiki, perubahan harga dan kategori dapat disimpan dengan benar. Gambar lama juga tetap digunakan apabila pengguna tidak mengunggah gambar baru.
 
 **Dokumentasi:**
-![Mengubah Data Hp OPPO](images/Gambar26.jpg)
+![Mengubah Data Hp OPPO](gambar/Gambar12.jpg)
 
-![Hasil Mengubah Data](images/Gambar27.jpg)
+![Hasil Mengubah Data](gambar/Gambar13.jpg)
 
 #### 3.11 Menghapus Data Barang (DELETE)
 
@@ -190,33 +190,17 @@ Pada halaman utama, ditambahkan link Hapus pada setiap baris data barang. Ketika
 Setelah penghapusan berhasil, halaman kembali ke `index.php` dan data yang dihapus tidak lagi ditampilkan.
 
 **Dokumentasi:**
-![Menambah Tombol Hapus](images/Gambar28.jpg)
+![Menambah Tombol Hapus](gambar/Gambar14.jpg)
 
-[Menambah Tombol Hapus](images/Gambar29.jpg)
+[Menambah Tombol Hapus](gambar/Gambar15.jpg)
 
-![Menghapus Data](images/Gambar30.jpg)
-
-![Menghapus Data](images/Gambar31.jpg)
+![Menghapus Data](gambar/Gambar16.jpg)
 
 ### 4. Struktur Folder Proyek
 
-Struktur folder proyek yang digunakan dalam praktikum ini adalah:
-
-```text
-lab8_php_database/
+Lab8Web/
 │
 ├── gambar/
-│   ├── hp_samsung.jpg
-│   ├── hp_xiaomi.jpg
-│   └── hp_oppo.jpg
-│
-├── screenshots/
-│   ├── 01-xampp.jpg
-│   ├── 02-phpmyadmin.jpg
-│   ├── 03-sql-database.jpg
-│   ├── 04-database-error.jpg
-│   ├── 05-sql-tabel.jpg
-│   └── 06-tabel-berhasil.jpg
 │
 ├── koneksi.php
 ├── index.php
@@ -224,23 +208,26 @@ lab8_php_database/
 ├── ubah.php
 ├── hapus.php
 └── README.md
-```
 
 ### 5. Cara Menjalankan Program
 
-Berikut langkah-langkah untuk menjalankan aplikasi:
+Simpan folder Lab8Web di dalam direktori D:\xampp\htdocs\.
 
-1. Pastikan XAMPP sudah terinstal.
-2. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
-3. Pastikan database `latihan1` sudah dibuat.
-4. Pastikan tabel `data_barang` sudah tersedia.
-5. Simpan folder proyek `lab8_php_database` di dalam folder `htdocs`.
-6. Buka browser Google Chrome.
-7. Masukkan alamat berikut:
+Buka XAMPP Control Panel.
 
-   `http://localhost/lab8_php_database/`
+Jalankan Apache dan MySQL.
 
-8. Halaman Data Barang akan muncul dan aplikasi siap digunakan.
+Buka phpMyAdmin.
+
+Pastikan database latihan1 dan tabel data_barang sudah tersedia.
+
+Buka browser.
+
+Masukkan alamat berikut:
+
+[http://localhost/Lab8Web/]
+
+Program CRUD Data Barang siap digunakan.
 
 ### 6. Hasil Praktikum
 
